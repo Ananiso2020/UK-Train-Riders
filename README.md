@@ -17,6 +17,7 @@
  * ⭐️ بسملة الخولي (Basmala Elkholy)
  * ⭐️ أمنية علي (Omnia Ali)
  * ⭐️ رؤى الشقراء (Roaa Elshakra)
+Instructor: ENG/Kareem Bakli
 🗓️ خطة العمل
 | الخطوة | المرحلة | الوصف |
 |---|---|---|
